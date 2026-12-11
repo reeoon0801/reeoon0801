@@ -20,3 +20,5 @@ Git / GitHub：チーム開発での利用
 使用技術：Python / Flask / HTML / CSS / JavaScript / SQLite / Google OAuth / Gmail API / Google Calendar API / LLM API
 
 開発時のcommitは学校用アカウント @1F10250095 名義です
+
+※現在はAPI期限切れのため使えません。
